@@ -1,4 +1,4 @@
-Thâm quầng mắt, bọng mắt là vùng da dưới mắt đen sạm như gấu trúc làm cho gương mặt bạn lúc nào cũng thiếu sức sống và mệt mỏi. Vì vậy, ngay lúc này hãy tìm cách trị thâm mắt nhanh chóng để không ảnh hưởng đến “sắc thái khuôn mặt”. Dưới đây là TOP cách [trị thâm quầng mắt bẩm sinh](https://github.com/nguoivinhlong/tri-tham-quang-mat/wiki/4-cách-trị-thâm-quầng-mắt-bẩm-sinh-lâu-năm-hiệu-quả-nhanh), lâu năm nhanh nhất từ thiên nhiên chỉ sau vài phút. Cam kết giúp bạn chữa thâm mắt cấp tốc cho đôi mắt đẹp, sáng ngời.
+Thâm quầng mắt, bọng mắt là vùng da dưới mắt đen sạm như gấu trúc làm cho gương mặt bạn lúc nào cũng thiếu sức sống và mệt mỏi. Vì vậy, ngay lúc này hãy tìm cách trị thâm mắt nhanh chóng để không ảnh hưởng đến “sắc thái khuôn mặt”. Dưới đây là TOP cách **[trị thâm quầng mắt bẩm sinh](https://github.com/nguoivinhlong/tri-tham-quang-mat/wiki/4-cách-trị-thâm-quầng-mắt-bẩm-sinh-lâu-năm-hiệu-quả-nhanh)**, lâu năm nhanh nhất từ thiên nhiên chỉ sau vài phút. Cam kết giúp bạn chữa thâm mắt cấp tốc cho đôi mắt đẹp, sáng ngời.
 
 ![Mắt bị thâm quầng bẩm sinh](http://imageshack.com/a/img923/6634/XyL3Vp.jpg)
 
@@ -40,7 +40,7 @@ Cách trị thâm quầng mắt nhanh chóng bằng dưa chuột
 
 – Ngoài ra, bạn có thể thái lát mỏng dưa chuột rồi đắp trực tiếp lên mắt và vùng da bị thâm quầng mắt, nằm và giữ nguyên trong 30 phút.
 
-3. Cách chữa thâm quầng mắt bằng túi trà lạnh:
+**3. Cách chữa thâm quầng mắt bằng túi trà lạnh:**
 
 ![Trị thâm quầng mắt lâu năm bằng túi trà](http://imageshack.com/a/img924/1682/XWtFVQ.jpg)
 
@@ -56,7 +56,7 @@ Cách chữa thâm quầng mắt cấp tốc  tự nhiên bằng túi trà lạn
 
 **4. Cà chua – Cách trị thâm quầng mắt lâu năm, bẩm sinh:**
 
-+ Bằng hỗn hợp bột nghệ, cà chua và chanh bạn dễ dàng thực hiện cách [trị thâm quầng mắt](https://github.com/nguoivinhlong/tri-tham-quang-mat) lâu năm, bẩm sinh từ thiên nhiên đơn giản mà hiệu quả như sau:
++ Bằng hỗn hợp bột nghệ, cà chua và chanh bạn dễ dàng thực hiện cách **[trị thâm quầng mắt](https://github.com/nguoivinhlong/tri-tham-quang-mat)** lâu năm, bẩm sinh từ thiên nhiên đơn giản mà hiệu quả như sau:
 
 – Đầu tiên lấy 1 quả cà chua để ép thành nước cho vào cốc.
 
@@ -74,5 +74,6 @@ Với 4 cách trị thâm mắt bằng các nguyên liệu ở trên sẽ mang l
 
 Trong trường hợp nếu bạn đã áp dụng cách trị thâm quầng mắt trên đây mà tình trạng vẫn không cải thiện được thì các bác sĩ da liễu bệnh viện thẩm mỹ Ngọc Dung khuyên bạn nên áp dụng phương pháp trị thâm mắt hiệu quả bằng công nghệ cao. Công nghệ trị thâm quầng mắt bẩm sinh bằng ánh sáng New E-light hiện là lựa chọn tối ưu hiện nay. 
 
-Nếu những thông tin chia sẽ trên đây chưa làm bạn hài lòng và còn thắc mắc về các vấn đề liên quan đến trị thâm mắt hãy gọi điện lên tổng đài: 1800 6377 để được tư vấn trực tiếp từ các chuyên gia hàng đầu 24/7. 
+Nếu những thông tin chia sẽ trên đây chưa làm bạn hài lòng và còn thắc mắc về các vấn đề liên quan đến trị thâm mắt hãy gọi điện lên tổng đài: 1800 6377 để được tư vấn trực tiếp từ các chuyên gia hàng đầu 24/7.
+
 Về >> [Trang chủ](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki) <<
