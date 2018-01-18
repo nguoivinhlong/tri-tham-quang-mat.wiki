@@ -14,6 +14,7 @@ Chanh có tính axit nhẹ, được xem là cách tẩy trắng tự nhiên lý
 Xóa quầng thâm mắt bằng dầu dừa và dưa leo.
 Dưa leo gọt vỏ, rửa sach, cắt thành từng khúc dài, ép lấy nước. Trộn 3 muỗng canh nước ép dưa leo với 1 thìa cafe dầu dừa nguyên chất. Vệ sinh da thật sạch với nước ấm, lau khô rồi thoa hỗn hợp này lên. Đủ 20 phút, rửa mặt thật sạch với nước mát rồi lau khô. Thực hiện cách xóa quầng thâm mắt bằng dầu dừa và dưa leo 3 lần/tuần. Dưa leo có tính mát, giúp trị thâm và cung cấp đủ nước cho da. Dầu dừa cũng vậy, nó ngăn chặn các hoạt động của gốc tế bào tự do, đồng thời bổ sung vitamin E trong việc tái tạo da. Hai nguyên liệu này bổ sung và bù trừ cho nhau, giúp đẩy lùi quầng thâm mắt trong thời gian sớm nhất. Không chỉ có vậy, nó còn giúp dưỡng da trắng sáng và hồng hào từ sâu bên trong.
 ![](https://i.imgur.com/bUpoNOM.png)
+
 Những lưu ý đang nhớ khi thực hiện xóa quầng thâm mắt bằng dầu dừa:
 - Bước vệ sinh da rất quan trọng, quyết định khả năng hấp thu của da có tốt hay không. Do đó, dù bận đến đâu, các bạn cũng không được bỏ qua bước này. Thường thì dùng nước ấm để vệ dinh da. Nếu như muốn hiệu quả tốt hơn, các bạn có thể làm sạch bằng nước muối hoặc nước chanh pha loãng.
 
